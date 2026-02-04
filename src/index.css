@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@keyframes logoFadeZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-logo {
+  animation: logoFadeZoom 1.2s ease-out forwards;
+}
